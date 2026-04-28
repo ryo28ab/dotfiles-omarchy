@@ -1,0 +1,31 @@
+# caches / temporary
+**/Cache/
+**/Code Cache/
+**/GPUCache/
+**/DawnCache/
+**/Service Worker/
+**/Crash Reports/
+**/blob_storage/
+**/Local Storage/
+**/Session Storage/
+**/IndexedDB/
+**/databases/
+**/logs/
+**/*.log
+**/*.tmp
+**/*.bak
+**/*~
+**/.DS_Store
+
+# Zed runtime-ish files
+config/zed/db/
+config/zed/blob_store/
+config/zed/conversations/
+config/zed/prompts/
+config/zed/tasks.json
+config/zed/file_history*
+
+# Vivaldi profile data: keep custom CSS only, not browser profile
+config/vivaldi/Default/
+config/vivaldi/Crash Reports/
+config/vivaldi/User Data/
